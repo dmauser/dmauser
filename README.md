@@ -382,6 +382,7 @@ Community repositories with great Azure Networking content:
 <sub>Auto-generated daily from my public repositories — see <code>.github/workflows/update-repos.yml</code>.</sub>
 
 <!-- RECENTLY_UPDATED:START -->
+- [azure-sre-agent-dr-lab](https://github.com/dmauser/azure-sre-agent-dr-lab) — Azure SRE Agent demo lab: APIM regional failover (East US 2 -> Central US) with Front Door, App Gateway, Entra ID and Chaos Studio ![updated](https://img.shields.io/github/last-commit/dmauser/azure-sre-agent-dr-lab?style=flat-square&label=updated&color=informational)
 - [network-desk](https://github.com/dmauser/network-desk) — Network Desk - GitHub Copilot CLI extension pack: 20 specialist AI agents for cloud networking (Azure/AWS/GCP), firewalls (14 vendors), and report generation ![updated](https://img.shields.io/github/last-commit/dmauser/network-desk?style=flat-square&label=updated&color=informational)
 - [dmauser-website](https://github.com/dmauser/dmauser-website) — Personal site: Azure networking labs and writing. Astro on Cloudflare Pages. ![updated](https://img.shields.io/github/last-commit/dmauser/dmauser-website?style=flat-square&label=updated&color=informational)
 - [azure-gcp-interconnect-lab](https://github.com/dmauser/azure-gcp-interconnect-lab) — Minimum-cost lab proving private VM-to-VM connectivity between Azure and GCP over a Google Cloud Partner Cross-Cloud Interconnect transport paired with an Azure Multicloud Interconnect ExpressRoute circuit. Terraform + guided PowerShell/bash setup. ![updated](https://img.shields.io/github/last-commit/dmauser/azure-gcp-interconnect-lab?style=flat-square&label=updated&color=informational)
@@ -391,7 +392,6 @@ Community repositories with great Azure Networking content:
 - [az-sre-dtrace-snow](https://github.com/dmauser/az-sre-dtrace-snow) ![updated](https://img.shields.io/github/last-commit/dmauser/az-sre-dtrace-snow?style=flat-square&label=updated&color=informational)
 - [azure-dnsresolver-failover](https://github.com/dmauser/azure-dnsresolver-failover) ![updated](https://img.shields.io/github/last-commit/dmauser/azure-dnsresolver-failover?style=flat-square&label=updated&color=informational)
 - [azure-virtualwan](https://github.com/dmauser/azure-virtualwan) — Azure Virtual WAN articles and LABs ![updated](https://img.shields.io/github/last-commit/dmauser/azure-virtualwan?style=flat-square&label=updated&color=informational)<br>  <sub>`azure` · `networking` · `virtual` · `wan`</sub>
-- [azure-zt-lab](https://github.com/dmauser/azure-zt-lab) — Lab using Zero Tier ![updated](https://img.shields.io/github/last-commit/dmauser/azure-zt-lab?style=flat-square&label=updated&color=informational)
 <!-- RECENTLY_UPDATED:END -->
 
 </details>
@@ -406,6 +406,7 @@ Community repositories with great Azure Networking content:
 <sub>Public repos not yet filed into a topic section above — auto-generated, a worklist for curation.</sub>
 
 <!-- NEW_REPOS:START -->
+- [azure-sre-agent-dr-lab](https://github.com/dmauser/azure-sre-agent-dr-lab) — Azure SRE Agent demo lab: APIM regional failover (East US 2 -> Central US) with Front Door, App Gateway, Entra ID and Chaos Studio ![updated](https://img.shields.io/github/last-commit/dmauser/azure-sre-agent-dr-lab?style=flat-square&label=updated&color=informational)
 - [dmauser-website](https://github.com/dmauser/dmauser-website) — Personal site: Azure networking labs and writing. Astro on Cloudflare Pages. ![updated](https://img.shields.io/github/last-commit/dmauser/dmauser-website?style=flat-square&label=updated&color=informational)
 - [azure-gcp-interconnect-lab](https://github.com/dmauser/azure-gcp-interconnect-lab) — Minimum-cost lab proving private VM-to-VM connectivity between Azure and GCP over a Google Cloud Partner Cross-Cloud Interconnect transport paired with an Azure Multicloud Interconnect ExpressRoute circuit. Terraform + guided PowerShell/bash setup. ![updated](https://img.shields.io/github/last-commit/dmauser/azure-gcp-interconnect-lab?style=flat-square&label=updated&color=informational)
 - [az-sre-dtrace-snow](https://github.com/dmauser/az-sre-dtrace-snow) ![updated](https://img.shields.io/github/last-commit/dmauser/az-sre-dtrace-snow?style=flat-square&label=updated&color=informational)
